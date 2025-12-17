@@ -1,5 +1,5 @@
-STUID = 231220000
-STUNAME = 张三
+STUID = 526833
+STUNAME = Steven Chen
 
 # DO NOT modify the following code!!!
 
